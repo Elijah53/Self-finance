@@ -375,7 +375,7 @@ async def get_ai_insights(request: InsightRequest, user_id: str = Depends(verify
         transactions = await db.transactions.find({
             "user_id": user_id,
             "date": date_filter
-        }).to_list(length=None)
+        }, {"_id": 0}).to_list(length=None)
         
         if not transactions:
             return {"insight": "No transactions found for the selected period. Start tracking your expenses to get personalized insights!"}
