@@ -345,7 +345,7 @@ async def get_analytics_summary(user_id: str = Depends(verify_token)):
             category_income[category] = category_income.get(category, 0) + amount
     
     # Get budget data
-    budgets = await db.budgets.find({"user_id": user_id}).to_list(length=None)
+    budgets = await db.budgets.find({"user_id": user_id}, {"_id": 0}).to_list(length=None)
     
     return {
         "total_income": total_income,
