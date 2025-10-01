@@ -592,7 +592,7 @@ const Dashboard = () => {
                     <span className="text-gray-500 capitalize">{budget.period}</span>
                   </div>
                   {isOverBudget && (
-                    <p className="text-red-600 text-sm font-medium">⚠️ Over budget by ${(budget.current_spent - budget.limit_amount).toFixed(2)}</p>
+                    <p className="text-red-600 text-sm font-medium">⚠️ Over budget by ₹{(budget.current_spent - budget.limit_amount).toFixed(2)}</p>
                   )}
                 </div>
               </div>
