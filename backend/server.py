@@ -291,7 +291,7 @@ async def create_savings_goal(goal_data: SavingsGoalCreate, user_id: str = Depen
 
 @app.get("/api/savings-goals")
 async def get_savings_goals(user_id: str = Depends(verify_token)):
-    goals = await db.savings_goals.find({"user_id": user_id}).to_list(length=None)
+    goals = await db.savings_goals.find({"user_id": user_id}, {"_id": 0}).to_list(length=None)
     return goals
 
 @app.put("/api/savings-goals/{goal_id}/deposit")
