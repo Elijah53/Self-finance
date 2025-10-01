@@ -217,7 +217,7 @@ async def login(user_data: UserLogin):
 # Categories endpoints
 @app.get("/api/categories")
 async def get_categories():
-    categories = await db.categories.find().to_list(length=None)
+    categories = await db.categories.find({}, {"_id": 0}).to_list(length=None)
     return categories
 
 # Transactions endpoints
