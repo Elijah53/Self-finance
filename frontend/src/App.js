@@ -423,7 +423,7 @@ const Dashboard = () => {
                     <div className="flex justify-between">
                       <h4 className="font-medium text-gray-800">{transaction.description}</h4>
                       <span className={`font-semibold text-lg ${transaction.type === 'income' ? 'text-green-600' : 'text-red-600'}`}>
-                        {transaction.type === 'income' ? '+' : '-'}${transaction.amount.toFixed(2)}
+                        {transaction.type === 'income' ? '+' : '-'}₹{transaction.amount.toFixed(2)}
                       </span>
                     </div>
                     <p className="text-sm text-gray-500">{transaction.category_name} • {transaction.date}</p>
