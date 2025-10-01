@@ -267,7 +267,7 @@ const Dashboard = () => {
                 <p className="text-sm text-gray-500">{transaction.category_name} • {transaction.date}</p>
               </div>
               <span className={`font-semibold ${transaction.type === 'income' ? 'text-green-600' : 'text-red-600'}`}>
-                {transaction.type === 'income' ? '+' : '-'}${transaction.amount.toFixed(2)}
+                {transaction.type === 'income' ? '+' : '-'}₹{transaction.amount.toFixed(2)}
               </span>
             </div>
           ))}
