@@ -748,8 +748,8 @@ const Dashboard = () => {
                 </div>
                 <div className="space-y-3">
                   <div className="flex justify-between text-sm">
-                    <span>Saved: ${goal.current_amount.toFixed(2)}</span>
-                    <span>Target: ${goal.target_amount.toFixed(2)}</span>
+                    <span>Saved: ₹{goal.current_amount.toFixed(2)}</span>
+                    <span>Target: ₹{goal.target_amount.toFixed(2)}</span>
                   </div>
                   <div className="w-full bg-gray-200 rounded-full h-3">
                     <div
