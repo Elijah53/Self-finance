@@ -305,7 +305,7 @@ async def deposit_to_goal(goal_id: str, amount: dict, user_id: str = Depends(ver
         {"$inc": {"current_amount": amount["amount"]}}
     )
     
-    updated_goal = await db.savings_goals.find_one({"id": goal_id, "user_id": user_id})
+    updated_goal = await db.savings_goals.find_one({"id": goal_id, "user_id": user_id}, {"_id": 0})
     return updated_goal
 
 @app.delete("/api/savings-goals/{goal_id}")
