@@ -271,7 +271,7 @@ async def create_budget(budget_data: BudgetCreate, user_id: str = Depends(verify
 
 @app.get("/api/budgets")
 async def get_budgets(user_id: str = Depends(verify_token)):
-    budgets = await db.budgets.find({"user_id": user_id}).to_list(length=None)
+    budgets = await db.budgets.find({"user_id": user_id}, {"_id": 0}).to_list(length=None)
     return budgets
 
 @app.delete("/api/budgets/{budget_id}")
