@@ -240,7 +240,7 @@ async def create_transaction(transaction_data: TransactionCreate, user_id: str =
 
 @app.get("/api/transactions")
 async def get_transactions(user_id: str = Depends(verify_token)):
-    transactions = await db.transactions.find({"user_id": user_id}).sort("created_at", -1).to_list(length=None)
+    transactions = await db.transactions.find({"user_id": user_id}, {"_id": 0}).sort("created_at", -1).to_list(length=None)
     return transactions
 
 @app.delete("/api/transactions/{transaction_id}")
