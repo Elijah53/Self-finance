@@ -830,15 +830,15 @@ const Dashboard = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
           <div className="bg-gradient-to-r from-green-400 to-green-600 rounded-xl p-6 text-white">
             <h3 className="text-sm font-semibold opacity-90">TOTAL INCOME</h3>
-            <p className="text-2xl font-bold">${analytics.total_income?.toFixed(2)}</p>
+            <p className="text-2xl font-bold">₹{analytics.total_income?.toFixed(2)}</p>
           </div>
           <div className="bg-gradient-to-r from-red-400 to-red-600 rounded-xl p-6 text-white">
             <h3 className="text-sm font-semibold opacity-90">TOTAL EXPENSES</h3>
-            <p className="text-2xl font-bold">${analytics.total_expenses?.toFixed(2)}</p>
+            <p className="text-2xl font-bold">₹{analytics.total_expenses?.toFixed(2)}</p>
           </div>
           <div className="bg-gradient-to-r from-blue-400 to-blue-600 rounded-xl p-6 text-white">
             <h3 className="text-sm font-semibold opacity-90">NET AMOUNT</h3>
-            <p className="text-2xl font-bold">${analytics.net_amount?.toFixed(2)}</p>
+            <p className="text-2xl font-bold">₹{analytics.net_amount?.toFixed(2)}</p>
           </div>
           <div className="bg-gradient-to-r from-purple-400 to-purple-600 rounded-xl p-6 text-white">
             <h3 className="text-sm font-semibold opacity-90">PERIOD</h3>
