@@ -394,7 +394,7 @@ async def get_ai_insights(request: InsightRequest, user_id: str = Depends(verify
         top_categories = sorted(category_expenses.items(), key=lambda x: x[1], reverse=True)[:5]
         
         # Get budgets for comparison
-        budgets = await db.budgets.find({"user_id": user_id}).to_list(length=None)
+        budgets = await db.budgets.find({"user_id": user_id}, {"_id": 0}).to_list(length=None)
         budget_status = []
         for budget in budgets:
             percentage_used = (budget["current_spent"] / budget["limit_amount"]) * 100 if budget["limit_amount"] > 0 else 0
