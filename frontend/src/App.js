@@ -225,15 +225,15 @@ const Dashboard = () => {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         <div className="bg-gradient-to-r from-green-400 to-green-600 rounded-xl p-6 text-white">
           <h3 className="text-lg font-semibold opacity-90">Total Income</h3>
-          <p className="text-3xl font-bold">${analytics?.total_income?.toFixed(2) || '0.00'}</p>
+          <p className="text-3xl font-bold">₹{analytics?.total_income?.toFixed(2) || '0.00'}</p>
         </div>
         <div className="bg-gradient-to-r from-red-400 to-red-600 rounded-xl p-6 text-white">
           <h3 className="text-lg font-semibold opacity-90">Total Expenses</h3>
-          <p className="text-3xl font-bold">${analytics?.total_expenses?.toFixed(2) || '0.00'}</p>
+          <p className="text-3xl font-bold">₹{analytics?.total_expenses?.toFixed(2) || '0.00'}</p>
         </div>
         <div className="bg-gradient-to-r from-blue-400 to-blue-600 rounded-xl p-6 text-white">
           <h3 className="text-lg font-semibold opacity-90">Net Amount</h3>
-          <p className="text-3xl font-bold">${analytics?.net_amount?.toFixed(2) || '0.00'}</p>
+          <p className="text-3xl font-bold">₹{analytics?.net_amount?.toFixed(2) || '0.00'}</p>
         </div>
       </div>
 
