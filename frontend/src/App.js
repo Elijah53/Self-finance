@@ -857,7 +857,7 @@ const Dashboard = () => {
                   <div key={category} className="space-y-2">
                     <div className="flex justify-between">
                       <span className="font-medium text-gray-700">{category}</span>
-                      <span className="text-gray-900 font-semibold">${amount.toFixed(2)} ({percentage.toFixed(1)}%)</span>
+                      <span className="text-gray-900 font-semibold">₹{amount.toFixed(2)} ({percentage.toFixed(1)}%)</span>
                     </div>
                     <div className="w-full bg-gray-200 rounded-full h-2">
                       <div
@@ -885,7 +885,7 @@ const Dashboard = () => {
                   <div key={category} className="space-y-2">
                     <div className="flex justify-between">
                       <span className="font-medium text-gray-700">{category}</span>
-                      <span className="text-gray-900 font-semibold">${amount.toFixed(2)} ({percentage.toFixed(1)}%)</span>
+                      <span className="text-gray-900 font-semibold">₹{amount.toFixed(2)} ({percentage.toFixed(1)}%)</span>
                     </div>
                     <div className="w-full bg-gray-200 rounded-full h-2">
                       <div
