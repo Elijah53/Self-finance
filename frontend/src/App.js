@@ -928,8 +928,8 @@ const Dashboard = () => {
                       ></div>
                     </div>
                     <div className="flex justify-between text-sm text-gray-600">
-                      <span>${budget.current_spent.toFixed(2)} spent</span>
-                      <span>${budget.limit_amount.toFixed(2)} budget</span>
+                      <span>₹{budget.current_spent.toFixed(2)} spent</span>
+                      <span>₹{budget.limit_amount.toFixed(2)} budget</span>
                     </div>
                   </div>
                 );
