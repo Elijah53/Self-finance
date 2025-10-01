@@ -325,7 +325,7 @@ async def get_analytics_summary(user_id: str = Depends(verify_token)):
     transactions = await db.transactions.find({
         "user_id": user_id,
         "date": {"$regex": f"^{current_month}"}
-    }).to_list(length=None)
+    }, {"_id": 0}).to_list(length=None)
     
     # Calculate totals
     total_income = sum(t["amount"] for t in transactions if t["type"] == "income")
